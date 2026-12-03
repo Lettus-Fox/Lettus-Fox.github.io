@@ -1,0 +1,25 @@
+body {
+    background-color: #9e9a9a;
+    font-family: Arial, sans-serif;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+.links {
+
+}
+ul {
+    list-style-type:none;
+    margin:0;
+    padding:0;
+}
+h1{
+    text-align: center;
+    color: #1d4063;
+    font-size: 46px;
+}
+h2{
+    text-align: center;
+    color: #6292c2;
+    font-size: 32px;
+}

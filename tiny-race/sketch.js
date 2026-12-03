@@ -23,12 +23,6 @@ function draw() {
     circle(racerXs[i], y, 25);
   }
 }
-if (racerXs[0] >= finishX) {
-  fill("yellow")
-}
 
-if (racerXs[1] >= finishX) {
-
-}
 
 
