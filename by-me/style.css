@@ -1,0 +1,57 @@
+        body {
+            margin: 0;
+            padding: 32px 20px;
+            background: #9e9a9a;
+            color: #333;
+            font-family: Arial, sans-serif;
+        }
+
+        h1 {
+            color: #1d4063;
+            text-align: center;
+        }
+
+        .website-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+            max-width: 1000px;
+            margin: 28px auto;
+        }
+
+        .website-card {
+            overflow: hidden;
+            border: 4px solid #000;
+            border-radius: 12px;
+            background: #fff;
+            color: #1d4063;
+            text-align: center;
+            text-decoration: none;
+        }
+
+        .website-card:nth-child(3) {
+            grid-column: 1 / -1;
+            justify-self: center;
+            width: min(100%, 300px);
+        }
+
+        .website-card img {
+            display: block;
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        .website-card h2 {
+            margin: 14px;
+        }
+
+        .website-card:hover,
+        .website-card:focus-visible {
+            outline: 3px solid #1d4063;
+            outline-offset: 3px;
+        }
+
+        .note {
+            text-align: center;
+        }
