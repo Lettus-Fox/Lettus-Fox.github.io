@@ -1,3 +1,4 @@
+/* Establish the page's base colors, typeface, and edge-to-edge body layout. */
 body {
     background-color: #9e9a9a;
     font-family: Arial, sans-serif;
@@ -6,16 +7,24 @@ body {
     padding: 0;
 }
 
+/* Add breathing room around the sports heading, photos, and text panels. */
 main {
     padding: 20px;
 }
 
+/* Keep the top-right return link inset from the edge of the sports page. */
+.page-nav {
+    padding: 20px 20px 0;
+}
+
+/* Place the two sports side by side on wider screens. */
 .sport-gallery {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 20px;
 }
 
+/* Make each photo fill its column and crop it to a tall, screen-filling frame. */
 .sport img {
     display: block;
     width: 100%;
@@ -23,6 +32,7 @@ main {
     object-fit: cover;
 }
 
+/* Give the description beneath each photo a visible text-box border. */
 .sport-text {
     min-height: 120px;
     margin-top: 12px;
@@ -32,10 +42,12 @@ main {
     background: #fff;
 }
 
+/* Keep the title inside each bordered panel close to its top edge. */
 .sport-text h2 {
     margin-top: 0;
 }
 
+/* Stack the sports vertically and keep photos tall on narrow screens. */
 @media (max-width: 700px) {
     .sport-gallery {
         grid-template-columns: 1fr;
@@ -46,11 +58,14 @@ main {
     }
 }
 
+/* Shared navigation styles for lists using the links class. */
 .links {
     display: flex;
     justify-content: center;
     gap: 12px;
 }
+
+/* Style each navigation link as a button-like bordered item. */
 .links a {
     display: block;
     padding: 10px 14px;
@@ -60,16 +75,22 @@ main {
     color: rgb(250, 250, 250);
     text-decoration: underline;
 }
+
+/* Remove the browser's default bullets and spacing from lists. */
 ul {
     list-style-type:none;
     margin:0;
     padding:0;
 }
+
+/* Apply the shared centered heading style. */
 h1{
     text-align: center;
     color: #1d4063;
     font-size: 46px;
 }
+
+/* Use a contrasting color and size for second-level headings. */
 h2{
     text-align: center;
     color: #53799e;

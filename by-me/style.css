@@ -1,3 +1,4 @@
+/* Set the page's base spacing, colors, and typeface. */
         body {
             margin: 0;
             padding: 32px 20px;
@@ -6,11 +7,13 @@
             font-family: Arial, sans-serif;
         }
 
+        /* Center the main page heading and apply the shared heading color. */
         h1 {
             color: #1d4063;
             text-align: center;
         }
 
+        /* Arrange website cards in responsive columns with a centered maximum width. */
         .website-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
@@ -19,6 +22,7 @@
             margin: 28px auto;
         }
 
+        /* Give each linked website card a consistent bordered appearance. */
         .website-card {
             overflow: hidden;
             border: 4px solid #000;
@@ -29,6 +33,7 @@
             text-decoration: none;
         }
 
+        /* Crop preview images to a uniform card size. */
         .website-card img {
             display: block;
             width: 100%;
@@ -36,16 +41,37 @@
             object-fit: cover;
         }
 
+        /* Add spacing around each card title. */
         .website-card h2 {
             margin: 14px;
         }
 
+        /* Show a visible outline for hovered and keyboard-focused cards. */
         .website-card:hover,
         .website-card:focus-visible {
             outline: 3px solid #1d4063;
             outline-offset: 3px;
         }
 
+        /* Align the return link at the top-right of pages that use this stylesheet. */
+        .page-nav {
+            display: flex;
+            justify-content: flex-end;
+            margin-bottom: 16px;
+        }
+
+        /* Match the bordered button style used by the home-page navigation links. */
+        .home-link {
+            display: block;
+            padding: 10px 14px;
+            background-color: #666666;
+            border: 5px solid #000;
+            border-radius: 12px;
+            color: rgb(250, 250, 250);
+            text-decoration: underline;
+        }
+
+        /* Center the introductory note above the card grid. */
         .note {
             text-align: center;
         }
