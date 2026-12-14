@@ -32,6 +32,11 @@ main {
     object-fit: cover;
 }
 
+.sport img.snowboard-photo {
+    object-fit: cover;
+    object-position: center 20%;
+}
+
 /* Give the description beneath each photo a visible text-box border. */
 .sport-text {
     min-height: 120px;
