@@ -101,3 +101,17 @@ h2{
     color: #53799e;
     font-size: 32px;
 }
+
+/* Keep the home-page introduction readable and evenly spaced. */
+.about-content {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.about-content p {
+    margin: 0 auto 24px;
+    font-family: "Trebuchet MS", Arial, sans-serif;
+    font-size: 18px;
+    line-height: 1.7;
+}
